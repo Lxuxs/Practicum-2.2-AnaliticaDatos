@@ -1,0 +1,20 @@
+# Archivos de configuración local y contraseñas
+.env
+
+# Carpetas de datos (archivos pesados de Excel o CSV)
+data/
+
+# Entornos virtuales de Python
+.venv/
+env/
+ENV/
+
+# Archivos temporales de compilación de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos temporales del sistema u otras herramientas
+.DS_Store
+.ipynb_checkpoints/
